@@ -1,20 +1,58 @@
 {
-  "active_provider": "openai",
+  "active_provider": "gemini",
   "auth": {
     "access_token": "",
     "email": "",
     "name": "",
-    "provider": "openai"
+    "provider": "none"
   },
   "providers": [
     {
-      "name": "openai",
-      "display_name": "OpenAI",
       "base_url": "https://api.openai.com/v1",
-      "model": "",
-      "input_price_per_1m": 0,
-      "output_price_per_1m": 0,
-      "keys": []
+      "display_name": "OpenAI",
+      "input_price_per_1m": 0.15,
+      "keys": [],
+      "model": "gpt-4o-mini",
+      "name": "openai",
+      "output_price_per_1m": 0.6
+    },
+    {
+      "base_url": "https://api.anthropic.com/v1",
+      "display_name": "Anthropic (OpenAI-compat)",
+      "input_price_per_1m": 3.0,
+      "keys": [],
+      "model": "claude-3-5-sonnet-20241022",
+      "name": "anthropic",
+      "output_price_per_1m": 15.0
+    },
+    {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "display_name": "Google Gemini (OpenAI-compat)",
+      "input_price_per_1m": 0.1,
+      "keys": [],
+      "model": "gemini-2.0-flash",
+      "name": "gemini",
+      "output_price_per_1m": 0.4
+    },
+    {
+      "base_url": "https://openrouter.ai/api/v1",
+      "display_name": "OpenRouter",
+      "input_price_per_1m": 0.15,
+      "keys": [],
+      "model": "openai/gpt-4o-mini",
+      "name": "openrouter",
+      "output_price_per_1m": 0.6
+    },
+    {
+      "base_url": "http://localhost:11434/v1",
+      "display_name": "Ollama (Local)",
+      "input_price_per_1m": 0.0,
+      "keys": [
+        "ollama-local"
+      ],
+      "model": "llama3.2",
+      "name": "ollama",
+      "output_price_per_1m": 0.0
     }
   ]
 }
