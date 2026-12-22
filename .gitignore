@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Sensitive API keys & auth tokens
+config/keys.json
+config/auth.json
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
